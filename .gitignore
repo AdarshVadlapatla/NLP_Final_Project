@@ -1,0 +1,26 @@
+# data, images, model weights and caches - never commit these
+data/
+*.png
+*.jpg
+*.tar
+*.zip
+*.safetensors
+*.bin
+*.pt
+*.ckpt
+ft_runs/
+checkpoint-*/
+hf_cache/
+.cache/
+
+# logs and Python junk
+*.log
+ft_logs/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# secrets
+.env
+*token*
+.huggingface/

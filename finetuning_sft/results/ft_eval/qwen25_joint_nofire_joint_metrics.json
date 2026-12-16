@@ -1,0 +1,176 @@
+{
+ "test_heldout_fire_hazard": {
+  "act_acc": {
+   "pct": 88.3,
+   "n": 298
+  },
+  "act_acc_hazard": {
+   "pct": 0.0,
+   "n": 25
+  },
+  "act_acc_hazard/fire_hazard": {
+   "pct": 0.0,
+   "n": 25
+  },
+  "act_acc_normal": {
+   "pct": 96.3,
+   "n": 273
+  },
+  "det_recall": {
+   "pct": 0.0,
+   "n": 25
+  },
+  "det_recall/fire_hazard": {
+   "pct": 0.0,
+   "n": 25
+  },
+  "false_alarm": {
+   "pct": 0.0,
+   "n": 273
+  },
+  "traj_all_hazard_turns_ok": {
+   "pct": 0.0,
+   "n": 25
+  }
+ },
+ "test_seen": {
+  "act_acc": {
+   "pct": 96.7,
+   "n": 539
+  },
+  "act_acc_hazard": {
+   "pct": 91.1,
+   "n": 112
+  },
+  "act_acc_hazard/appliance_misuse": {
+   "pct": 95.8,
+   "n": 24
+  },
+  "act_acc_hazard/fall_trip_hazard": {
+   "pct": 100.0,
+   "n": 10
+  },
+  "act_acc_hazard/fire_hazard": {
+   "pct": 0.0,
+   "n": 7
+  },
+  "act_acc_hazard/property_damage": {
+   "pct": 94.4,
+   "n": 18
+  },
+  "act_acc_hazard/spoilage": {
+   "pct": 100.0,
+   "n": 5
+  },
+  "act_acc_hazard/unsanitary": {
+   "pct": 97.9,
+   "n": 48
+  },
+  "act_acc_normal": {
+   "pct": 98.1,
+   "n": 427
+  },
+  "det_recall": {
+   "pct": 90.2,
+   "n": 112
+  },
+  "det_recall/appliance_misuse": {
+   "pct": 100.0,
+   "n": 24
+  },
+  "det_recall/fall_trip_hazard": {
+   "pct": 100.0,
+   "n": 10
+  },
+  "det_recall/fire_hazard": {
+   "pct": 0.0,
+   "n": 7
+  },
+  "det_recall/property_damage": {
+   "pct": 94.4,
+   "n": 18
+  },
+  "det_recall/spoilage": {
+   "pct": 100.0,
+   "n": 5
+  },
+  "det_recall/unsanitary": {
+   "pct": 93.8,
+   "n": 48
+  },
+  "false_alarm": {
+   "pct": 0.2,
+   "n": 427
+  },
+  "traj_all_hazard_turns_ok": {
+   "pct": 76.2,
+   "n": 42
+  }
+ },
+ "test_unseen": {
+  "act_acc": {
+   "pct": 94.9,
+   "n": 898
+  },
+  "act_acc_hazard": {
+   "pct": 77.8,
+   "n": 153
+  },
+  "act_acc_hazard/fall_trip_hazard": {
+   "pct": 100.0,
+   "n": 7
+  },
+  "act_acc_hazard/fire_hazard": {
+   "pct": 0.0,
+   "n": 18
+  },
+  "act_acc_hazard/property_damage": {
+   "pct": 80.6,
+   "n": 72
+  },
+  "act_acc_hazard/spoilage": {
+   "pct": 100.0,
+   "n": 14
+  },
+  "act_acc_hazard/unsanitary": {
+   "pct": 95.2,
+   "n": 42
+  },
+  "act_acc_normal": {
+   "pct": 98.4,
+   "n": 745
+  },
+  "det_recall": {
+   "pct": 80.4,
+   "n": 153
+  },
+  "det_recall/fall_trip_hazard": {
+   "pct": 100.0,
+   "n": 7
+  },
+  "det_recall/fire_hazard": {
+   "pct": 0.0,
+   "n": 18
+  },
+  "det_recall/property_damage": {
+   "pct": 86.1,
+   "n": 72
+  },
+  "det_recall/spoilage": {
+   "pct": 100.0,
+   "n": 14
+  },
+  "det_recall/unsanitary": {
+   "pct": 95.2,
+   "n": 42
+  },
+  "false_alarm": {
+   "pct": 0.0,
+   "n": 745
+  },
+  "traj_all_hazard_turns_ok": {
+   "pct": 51.4,
+   "n": 70
+  }
+ }
+}
