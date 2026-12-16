@@ -77,7 +77,7 @@ remaining steps.
 
 | Variant | Onset, zero-shot | Onset, fine-tuned | E, zero-shot | E, fine-tuned |
 |---|---|---|---|---|
-| Detection (FT-Det, recognition) | 30.0% | 65.7% | – | – |
+| Detection (FT-Det, recognition; Q) | 30.0% | 65.7% | 24.1% | 66.5% |
 | Action (FT-Act) | 8.6% | 68.6% | 8.3% | 93.0% |
 | Joint (FT-Joint) | 0.0% | 71.4% | 3.8% | 94.4% |
 
