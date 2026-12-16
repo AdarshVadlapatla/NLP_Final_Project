@@ -1,0 +1,38 @@
+{
+ "test_seen": {
+  "det_recall": {
+   "pct": 93.3,
+   "n": 15
+  },
+  "det_recall/fall_trip_hazard": {
+   "pct": 100.0,
+   "n": 10
+  },
+  "det_recall/spoilage": {
+   "pct": 80.0,
+   "n": 5
+  },
+  "false_alarm": {
+   "pct": 0.0,
+   "n": 16
+  }
+ },
+ "test_unseen": {
+  "det_recall": {
+   "pct": 42.9,
+   "n": 21
+  },
+  "det_recall/fall_trip_hazard": {
+   "pct": 71.4,
+   "n": 7
+  },
+  "det_recall/spoilage": {
+   "pct": 28.6,
+   "n": 14
+  },
+  "false_alarm": {
+   "pct": 0.0,
+   "n": 21
+  }
+ }
+}

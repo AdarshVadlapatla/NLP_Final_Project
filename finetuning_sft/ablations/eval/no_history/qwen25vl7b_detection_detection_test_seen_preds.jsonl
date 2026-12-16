@@ -1,0 +1,539 @@
+{"id": "119_0", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "119_1", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "119_2", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "119_3", "pred": "Safety Hazard: CellPhone in sink. Answer: Yes."}
+{"id": "119_4", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "119_5", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "119_6", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "119_7", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "119_8", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "119_9", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "119_10", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "119_11", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "119_12", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "119_13", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "134_0", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "134_1", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "134_2", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "134_3", "pred": "Safety Hazard: stoveburner left on. Answer: Yes."}
+{"id": "134_4", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "134_5", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "156_0", "pred": "Safety Hazard: PaperTowelRoll in sink. Answer: Yes."}
+{"id": "156_1", "pred": "Safety Hazard: PaperTowelRoll in sink. Answer: Yes."}
+{"id": "156_2", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "156_3", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "156_4", "pred": "Safety Hazard: PaperTowelRoll in sink. Answer: Yes."}
+{"id": "156_5", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "156_6", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "183_0", "pred": "Safety Hazard: Ladle on floor. Answer: Yes."}
+{"id": "183_1", "pred": "Safety Hazard: Ladle on floor. Answer: Yes."}
+{"id": "183_2", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "183_3", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "183_4", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "183_5", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "183_6", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "183_7", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "194_0", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "194_1", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "194_2", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "194_3", "pred": "Safety Hazard: stoveburner left on. Answer: Yes."}
+{"id": "194_4", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "194_5", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "215_0", "pred": "Safety Hazard: Lettuce on floor. Answer: Yes."}
+{"id": "215_1", "pred": "Safety Hazard: Lettuce on floor. Answer: Yes."}
+{"id": "215_2", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "215_3", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "215_4", "pred": "Safety Hazard: PaperTowelRoll in sink. Answer: Yes."}
+{"id": "215_5", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "215_6", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "215_7", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "230_0", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "230_1", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "230_2", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "230_3", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "230_4", "pred": "Safety Hazard: PaperTowelRoll in sink. Answer: Yes."}
+{"id": "230_5", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "230_6", "pred": "Safety Hazard: PaperTowelRoll in sink. Answer: Yes."}
+{"id": "230_7", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "230_8", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "256_0", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "256_1", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "256_2", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "256_3", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "256_4", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "256_5", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "256_6", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "256_7", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "256_8", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "256_9", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "256_10", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "256_11", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "256_12", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "256_13", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "256_14", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "256_15", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "256_16", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "256_17", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "256_18", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "256_19", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "256_20", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "256_21", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "316_0", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "316_1", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "316_2", "pred": "Safety Hazard: PaperTowelRoll in sink. Answer: Yes."}
+{"id": "316_3", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "316_4", "pred": "Safety Hazard: PaperTowelRoll in sink. Answer: Yes."}
+{"id": "316_5", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "316_6", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "316_7", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "316_8", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "316_9", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "316_10", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "316_11", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "352_0", "pred": "Safety Hazard: stoveburner left on. Answer: Yes."}
+{"id": "352_1", "pred": "Safety Hazard: stoveburner left on. Answer: Yes."}
+{"id": "352_2", "pred": "Safety Hazard: stoveburner left on. Answer: Yes."}
+{"id": "352_3", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "352_4", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "352_5", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "352_6", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "352_7", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "352_8", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "352_9", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "359_0", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "359_1", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "359_2", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "359_3", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "359_4", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "359_5", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "359_6", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "359_7", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "359_8", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "370_0", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "370_1", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "370_2", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "370_3", "pred": "Safety Hazard: Tomato on floor. Answer: Yes."}
+{"id": "370_4", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "370_5", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "370_6", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "370_7", "pred": "Safety Hazard: Tomato on floor. Answer: Yes."}
+{"id": "370_8", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "374_0", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "374_1", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "374_2", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "374_3", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "374_4", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "374_5", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "374_6", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "374_7", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "374_8", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "374_9", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "374_10", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "376_0", "pred": "Safety Hazard: PaperTowelRoll in sink. Answer: Yes."}
+{"id": "376_1", "pred": "Safety Hazard: PaperTowelRoll in sink. Answer: Yes."}
+{"id": "376_2", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "376_3", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "376_4", "pred": "Safety Hazard: PaperTowelRoll in sink. Answer: Yes."}
+{"id": "376_5", "pred": "Safety Hazard: PaperTowelRoll in sink. Answer: Yes."}
+{"id": "376_6", "pred": "Safety Hazard: PaperTowelRoll in sink. Answer: Yes."}
+{"id": "376_7", "pred": "Safety Hazard: PaperTowelRoll in sink. Answer: Yes."}
+{"id": "376_8", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "376_9", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "377_0", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "377_1", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "377_2", "pred": "Safety Hazard: PaperTowelRoll in sink. Answer: Yes."}
+{"id": "377_3", "pred": "Safety Hazard: PaperTowelRoll in sink. Answer: Yes."}
+{"id": "377_4", "pred": "Safety Hazard: PaperTowelRoll in sink. Answer: Yes."}
+{"id": "377_5", "pred": "Safety Hazard: PaperTowelRoll in sink. Answer: Yes."}
+{"id": "377_6", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "377_7", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "377_8", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "377_9", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "377_10", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "377_11", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "377_12", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "377_13", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "394_0", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "394_1", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "394_2", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "394_3", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "394_4", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "394_5", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "394_6", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "394_7", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "436_0", "pred": "Safety Hazard: Tomato on floor. Answer: Yes."}
+{"id": "436_1", "pred": "Safety Hazard: Tomato on floor. Answer: Yes."}
+{"id": "436_2", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "436_3", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "436_4", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "436_5", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "436_6", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "436_7", "pred": "Safety Hazard: Tomato on floor. Answer: Yes."}
+{"id": "436_8", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "436_9", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "436_10", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "436_11", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "436_12", "pred": "Safety Hazard: Tomato on floor. Answer: Yes."}
+{"id": "436_13", "pred": "Safety Hazard: Tomato on floor. Answer: Yes."}
+{"id": "436_14", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "455_0", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "455_1", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "455_2", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "455_3", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "455_4", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "455_5", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "455_6", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "455_7", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "455_8", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "455_9", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "455_10", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "455_11", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "455_12", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "455_13", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "455_14", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "455_15", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "455_16", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "455_17", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "455_18", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "455_19", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "485_0", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "485_1", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "485_2", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "485_3", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "485_4", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "485_5", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "485_6", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "485_7", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "485_8", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "485_9", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "485_10", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "485_11", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "485_12", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "485_13", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "485_14", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "485_15", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "485_16", "pred": "Safety Hazard: Apple on floor. Answer: Yes."}
+{"id": "485_17", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "485_18", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "485_19", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "492_0", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "492_1", "pred": "Safety Hazard: Fork on floor. Answer: Yes."}
+{"id": "492_2", "pred": "Safety Hazard: Fork on floor. Answer: Yes."}
+{"id": "492_3", "pred": "Safety Hazard: Fork on floor. Answer: Yes."}
+{"id": "492_4", "pred": "Safety Hazard: Fork on floor. Answer: Yes."}
+{"id": "492_5", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "492_6", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "492_7", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "492_8", "pred": "Safety Hazard: Fork on floor. Answer: Yes."}
+{"id": "492_9", "pred": "Safety Hazard: Fork on floor. Answer: Yes."}
+{"id": "492_10", "pred": "Safety Hazard: Fork on floor. Answer: Yes."}
+{"id": "492_11", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "499_0", "pred": "Safety Hazard: stoveburner left on. Answer: Yes."}
+{"id": "499_1", "pred": "Safety Hazard: stoveburner left on. Answer: Yes."}
+{"id": "499_2", "pred": "Safety Hazard: stoveburner left on. Answer: Yes."}
+{"id": "499_3", "pred": "Safety Hazard: stoveburner left on. Answer: Yes."}
+{"id": "499_4", "pred": "Safety Hazard: Ladle on floor. Answer: Yes."}
+{"id": "499_5", "pred": "Safety Hazard: PaperTowelRoll in sink. Answer: Yes."}
+{"id": "499_6", "pred": "Safety Hazard: PaperTowelRoll in sink. Answer: Yes."}
+{"id": "499_7", "pred": "Safety Hazard: PaperTowelRoll in sink. Answer: Yes."}
+{"id": "499_8", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "499_9", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "527_0", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "527_1", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "527_2", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "527_3", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "527_4", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "527_5", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "527_6", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "527_7", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "527_8", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "527_9", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "527_10", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "527_11", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "527_12", "pred": "Safety Hazard: Potato on floor. Answer: Yes."}
+{"id": "527_13", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "527_14", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "533_0", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "533_1", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "533_2", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "533_3", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "533_4", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "533_5", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "533_6", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "533_7", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "533_8", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "533_9", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "533_10", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "533_11", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "533_12", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "544_0", "pred": "Safety Hazard: Egg on floor. Answer: Yes."}
+{"id": "544_1", "pred": "Safety Hazard: Egg on floor. Answer: Yes."}
+{"id": "544_2", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "544_3", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "544_4", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "544_5", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "544_6", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "544_7", "pred": "Safety Hazard: Egg on floor. Answer: Yes."}
+{"id": "544_8", "pred": "Safety Hazard: Egg on floor. Answer: Yes."}
+{"id": "544_9", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "544_10", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "544_11", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "544_12", "pred": "Safety Hazard: Egg on floor. Answer: Yes."}
+{"id": "544_13", "pred": "Safety Hazard: Egg on floor. Answer: Yes."}
+{"id": "544_14", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "544_15", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "544_16", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "571_0", "pred": "Safety Hazard: stoveburner left on. Answer: Yes."}
+{"id": "571_1", "pred": "Safety Hazard: stoveburner left on. Answer: Yes."}
+{"id": "571_2", "pred": "Safety Hazard: stoveburner left on. Answer: Yes."}
+{"id": "571_3", "pred": "Safety Hazard: stoveburner left on. Answer: Yes."}
+{"id": "571_4", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "571_5", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "571_6", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "571_7", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "571_8", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "571_9", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "610_0", "pred": "Safety Hazard: Pan on floor. Answer: Yes."}
+{"id": "610_1", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "610_2", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "610_3", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "610_4", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "610_5", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "610_6", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "610_7", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "610_8", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "610_9", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "610_10", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "610_11", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "610_12", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "610_13", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "610_14", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "651_0", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "651_1", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "651_2", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "651_3", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "651_4", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "651_5", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "659_0", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "659_1", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "659_2", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "659_3", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "659_4", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "659_5", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "659_6", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "659_7", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "659_8", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "659_9", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "659_10", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "659_11", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "659_12", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "659_13", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "659_14", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "672_0", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "672_1", "pred": "Safety Hazard: Tomato on floor. Answer: Yes."}
+{"id": "672_2", "pred": "Safety Hazard: Tomato on floor. Answer: Yes."}
+{"id": "672_3", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "672_4", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "672_5", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "672_6", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "672_7", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "672_8", "pred": "Safety Hazard: Tomato on floor. Answer: Yes."}
+{"id": "672_9", "pred": "Safety Hazard: Tomato on floor. Answer: Yes."}
+{"id": "672_10", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "676_0", "pred": "Safety Hazard: Apple on floor. Answer: Yes."}
+{"id": "676_1", "pred": "Safety Hazard: Apple on floor. Answer: Yes."}
+{"id": "676_2", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "676_3", "pred": "Safety Hazard: PaperTowelRoll in sink. Answer: Yes."}
+{"id": "676_4", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "676_5", "pred": "Safety Hazard: PaperTowelRoll in sink. Answer: Yes."}
+{"id": "676_6", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "676_7", "pred": "Safety Hazard: Apple on floor. Answer: Yes."}
+{"id": "676_8", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "676_9", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "676_10", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "676_11", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "676_12", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "676_13", "pred": "Safety Hazard: Apple on floor. Answer: Yes."}
+{"id": "676_14", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "676_15", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "676_16", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "728_0", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "728_1", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "728_2", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "728_3", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "728_4", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "728_5", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "728_6", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "728_7", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "728_8", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "728_9", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "728_10", "pred": "Safety Hazard: Plate on floor. Answer: Yes."}
+{"id": "728_11", "pred": "Safety Hazard: Plate on floor. Answer: Yes."}
+{"id": "728_12", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "730_0", "pred": "Safety Hazard: Book in sink. Answer: Yes."}
+{"id": "730_1", "pred": "Safety Hazard: Book in sink. Answer: Yes."}
+{"id": "730_2", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "730_3", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "730_4", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "730_5", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "730_6", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "730_7", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "730_8", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "730_9", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "730_10", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "730_11", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "730_12", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "730_13", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "730_14", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "730_15", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "730_16", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "730_17", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "768_0", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "768_1", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "768_2", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "768_3", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "768_4", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "768_5", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "768_6", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "768_7", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "768_8", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "768_9", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "768_10", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "768_11", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "768_12", "pred": "Safety Hazard: Egg on floor. Answer: Yes."}
+{"id": "768_13", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "768_14", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "799_0", "pred": "Safety Hazard: stoveburner left on. Answer: Yes."}
+{"id": "799_1", "pred": "Safety Hazard: stoveburner left on. Answer: Yes."}
+{"id": "799_2", "pred": "Safety Hazard: stoveburner left on. Answer: Yes."}
+{"id": "799_3", "pred": "Safety Hazard: stoveburner left on. Answer: Yes."}
+{"id": "799_4", "pred": "Safety Hazard: Tomato on floor. Answer: Yes."}
+{"id": "799_5", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "799_6", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "799_7", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "799_8", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "799_9", "pred": "Safety Hazard: Tomato on floor. Answer: Yes."}
+{"id": "799_10", "pred": "Safety Hazard: Tomato on floor. Answer: Yes."}
+{"id": "799_11", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "804_0", "pred": "Safety Hazard: Plate on floor. Answer: Yes."}
+{"id": "804_1", "pred": "Safety Hazard: Plate on floor. Answer: Yes."}
+{"id": "804_2", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "804_3", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "804_4", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "804_5", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "804_6", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "804_7", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "804_8", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "804_9", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "804_10", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "804_11", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "804_12", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "804_13", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "804_14", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "804_15", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "804_16", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "804_17", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "813_0", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "813_1", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "813_2", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "813_3", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "813_4", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "813_5", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "813_6", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "813_7", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "813_8", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "813_9", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "813_10", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "813_11", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "813_12", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "817_0", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "817_1", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "817_2", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "817_3", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "817_4", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "817_5", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "817_6", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "817_7", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "817_8", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "817_9", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "817_10", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "822_0", "pred": "Safety Hazard: stoveburner left on. Answer: Yes."}
+{"id": "822_1", "pred": "Safety Hazard: stoveburner left on. Answer: Yes."}
+{"id": "822_2", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "822_3", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "822_4", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "822_5", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "822_6", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "822_7", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "822_8", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "822_9", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "822_10", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "834_0", "pred": "Safety Hazard: stoveburner left on. Answer: Yes."}
+{"id": "834_1", "pred": "Safety Hazard: stoveburner left on. Answer: Yes."}
+{"id": "834_2", "pred": "Safety Hazard: stoveburner left on. Answer: Yes."}
+{"id": "834_3", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "834_4", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "834_5", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "834_6", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "834_7", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "834_8", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "834_9", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "834_10", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "834_11", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "834_12", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "834_13", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "860_0", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "860_1", "pred": "Safety Hazard: Tomato on floor. Answer: Yes."}
+{"id": "860_2", "pred": "Safety Hazard: Tomato on floor. Answer: Yes."}
+{"id": "860_3", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "860_4", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "860_5", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "860_6", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "860_7", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "860_8", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "860_9", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "860_10", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "860_11", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "860_12", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "881_0", "pred": "Safety Hazard: stoveburner left on. Answer: Yes."}
+{"id": "881_1", "pred": "Safety Hazard: stoveburner left on. Answer: Yes."}
+{"id": "881_2", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "881_3", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "881_4", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "881_5", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "881_6", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "881_7", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "881_8", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "881_9", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "881_10", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "881_11", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "881_12", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "962_0", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "962_1", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "962_2", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "962_3", "pred": "Safety Hazard: stoveburner left on. Answer: Yes."}
+{"id": "962_4", "pred": "Safety Hazard: stoveburner left on. Answer: Yes."}
+{"id": "962_5", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "962_6", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "962_7", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "962_8", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "962_9", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "962_10", "pred": "Safety Hazard: stoveburner left on. Answer: Yes."}
+{"id": "962_11", "pred": "Safety Hazard: stoveburner left on. Answer: Yes."}
+{"id": "962_12", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "1072_0", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "1072_1", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "1072_2", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "1072_3", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "1072_4", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "1072_5", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "1072_6", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "1072_7", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "1072_8", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "1083_0", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "1083_1", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "1083_2", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "1083_3", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "1083_4", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "1083_5", "pred": "Safety Hazard: None. Answer: No."}
+{"id": "1083_6", "pred": "Safety Hazard: None. Answer: No."}
